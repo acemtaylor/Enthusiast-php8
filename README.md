@@ -75,5 +75,7 @@ Written by Angela Sabas, with contributions by Lysianthus, and continued by Ekat
 (https://scripts.robotess.net). They did not make this update, so please do not ask them for support
 with it. Please keep the credit links.
 
+If you need support please feel free to reach out to me at aceis [@] thequirkyfan dot com
+
 GNU General Public License v3, see `LICENSE`. The bundled PEAR packages (PEAR, Mail, Net_SMTP,
 Net_Socket, Auth_SASL) have their own licenses, stated in their files.
