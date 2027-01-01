@@ -1,32 +1,27 @@
 <?php
-// Prevent direct access to header.php
-if (basename($_SERVER['SCRIPT_FILENAME']) === 'header.php') {
-    exit(); // Use exit for clarity
+if (basename($_SERVER['SCRIPT_FILENAME']) == 'header.php') {
+    die();
 }
 
-// Include configuration and necessary files
 include_once 'config.php';
-require_once ENTH_PATH . 'get_full_info.php';
-require_once ENTH_PATH . 'show_collective_stats.php';
-?>
-<!DOCTYPE html>
-<html lang="en">
+require_once(ENTH_PATH . 'get_full_info.php');
+require_once(ENTH_PATH . 'show_collective_stats.php');
+
+?><!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Collective</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 </head>
 <body>
-    <h1>Sample Collective</h1>
-    <div style="text-align: center; margin: auto; font-weight: bold;">
-        <a href="index.php">Index</a> &bull;
-        <a href="joined.php">Joined</a> &bull;
-        <a href="current.php">Current</a> &bull;
-        <a href="upcoming.php">Upcoming</a> &bull;
-        <a href="pending.php">Pending</a> &bull;
-        <a href="affiliates.php">Affiliates</a>
-    </div>
-</body>
-</html>
+Sample Collective
+<br/><br/>
 
+<div style="text-align: center; margin: auto; font-weight: bold;">
+    <a href="index.php">Index</a> &bull;
+    <a href="joined.php">Joined</a> &bull;
+    <a href="current.php">Current</a> &bull;
+    <a href="upcoming.php">Upcoming</a> &bull;
+    <a href="pending.php">Pending</a> &bull;
+    <a href="affiliates.php">Affiliates</a>
+</div>
